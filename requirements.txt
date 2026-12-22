@@ -171,7 +171,7 @@ pygments==2.21.0
     #   rich
 pyparsing==3.3.3
     # via matplotlib
-pypdf==6.21.4
+pypdf==7.2.0
     # via tech-challenge-fase3
 pytest==9.2.0
     # via
