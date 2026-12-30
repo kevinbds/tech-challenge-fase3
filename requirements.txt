@@ -157,7 +157,7 @@ ptyprocess==0.7.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
     # via pexpect
 pure-eval==0.2.4
     # via stack-data
-pyarrow==23.0.1
+pyarrow==26.0.1
     # via tech-challenge-fase3
 pycparser==3.12 ; implementation_name == 'pypy'
     # via cffi
